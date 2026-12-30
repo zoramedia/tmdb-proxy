@@ -9,6 +9,10 @@
     ],
     "rewrites": [
         {
+            "source": "/img/t/p/:path*",
+            "destination": "https://image.tmdb.org/t/p/:path*"
+        },
+        {
             "source": "/t/p/:path*",
             "destination": "https://image.tmdb.org/t/p/:path*"
         },
